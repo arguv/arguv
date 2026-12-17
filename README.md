@@ -46,6 +46,6 @@ Build with purpose. Learn continuously. Improve every day.
 
 <p>
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white" height="24" alt="Claude Code">
-  <img src="https://img.shields.io/badge/Codex-10A37F?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTQgNmw2IDYtNiA2TTEyIDE4aDgiLz48L3N2Zz4=" height="24" alt="Codex">
+  <img src="https://img.shields.io/badge/Codex-10A37F?style=flat&logo=openai&logoColor=white" height="24" alt="Codex">
   <img src="https://img.shields.io/badge/GitHub_Copilot-6E40C9?style=flat&logo=githubcopilot&logoColor=white" height="24" alt="GitHub Copilot">
 </p>
